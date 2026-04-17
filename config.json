@@ -1,0 +1,22 @@
+{
+  "name": "Spotify Audiobook Monitor",
+  "version": "1.0.0",
+  "slug": "spotify_audiobooks",
+  "description": "Scrapes Spotify audiobook usage",
+  "startup": "services",
+  "boot": "auto",
+  "arch": ["amd64", "aarch64"],
+  "ports": {
+    "8099/tcp": 8099
+  },
+  "options": {
+    "max_hours": 15,
+    "billing_day": 1,
+    "cookie_string": ""
+  },
+  "schema": {
+    "max_hours": "int",
+    "billing_day": "int",
+    "cookie_string": "str"
+  }
+}
